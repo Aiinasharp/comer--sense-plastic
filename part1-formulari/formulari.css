@@ -1,3 +1,4 @@
+/* Estils generals de la pàgina */
 body {
   font-family: Arial, sans-serif;
   background: #f4f7f4;
@@ -5,11 +6,13 @@ body {
   padding: 20px;
 }
 
+/* Títol principal centrat i en verd */
 h1 {
   text-align: center;
   color: #2e7d32;
 }
 
+/* Contenidor del formulari amb ombra i vores arrodonides */
 form {
   max-width: 420px;
   margin: 0 auto;
@@ -19,12 +22,14 @@ form {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
+/* Etiquetes dels camps en negreta */
 label {
   display: block;
   margin-top: 14px;
   font-weight: bold;
 }
 
+/* Camps de text, contrasenya i desplegables */
 input[type="text"],
 input[type="password"],
 select {
@@ -34,11 +39,13 @@ select {
   box-sizing: border-box;
 }
 
+/* Ressaltat verd quan s'escriu dins un camp */
 input:focus,
 select:focus {
   outline: 2px solid #2e7d32;
 }
 
+/* Text dels missatges d'error en vermell */
 .error {
   display: block;
   color: #b00020;
@@ -46,25 +53,30 @@ select:focus {
   min-height: 1em;
 }
 
+/* Vora vermella per als camps que tenen un error */
 .camp-invalid {
   border: 2px solid #b00020;
 }
 
+/* Etiqueta de la casella de privacitat sense negreta */
 .check {
   font-weight: normal;
 }
 
+/* Alineació dels botons d'esborrar i enviar */
 .botons {
   margin-top: 20px;
   display: flex;
   gap: 10px;
 }
 
+/* Estil bàsic dels botons */
 button {
   cursor: pointer;
   padding: 8px 14px;
 }
 
+/* Caixa on es mostra el resum final */
 #resum {
   max-width: 420px;
   margin: 20px auto;

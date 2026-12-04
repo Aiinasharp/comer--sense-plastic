@@ -1,18 +1,18 @@
-// ---------- Funciones auxiliares ----------
+// ---------- Funcions auxiliars ----------
 
-// Muestra un mensaje de error bajo un campo y marca el campo en rojo
+// Mostra un missatge d'error a sota i pinta el camp de vermell
 function mostraError(idCamp, missatge) {
   document.getElementById("error-" + idCamp).textContent = missatge;
   document.getElementById(idCamp).classList.add("camp-invalid");
 }
 
-// Quita el error de un campo
+// Neteja l'error d'un camp
 function netejaError(idCamp) {
   document.getElementById("error-" + idCamp).textContent = "";
   document.getElementById(idCamp).classList.remove("camp-invalid");
 }
 
-// Pone en mayúscula la primera letra de cada palabra
+// Posa la primera lletra de cada paraula en majúscula
 function majusculaPrimeraLletra(text) {
   const paraules = text.trim().split(" ");
   const resultat = [];
@@ -24,7 +24,7 @@ function majusculaPrimeraLletra(text) {
   return resultat.join(" ");
 }
 
-// Comprueba que el código postal tenga exactamente 5 dígitos
+// Comprova que el codi postal tingui exactament 5 dígits
 function codiPostalValid(cp) {
   if (cp.length !== 5) {
     return false;
@@ -37,7 +37,7 @@ function codiPostalValid(cp) {
   return true;
 }
 
-// Comprueba que el correo tenga una sola @ y al menos un punto después
+// Comprova que el correu tingui només una @ i almenys un punt després
 function correuValid(correu) {
   const parts = correu.split("@");
   if (parts.length !== 2) {
@@ -49,7 +49,7 @@ function correuValid(correu) {
   return parts[1].includes(".");
 }
 
-// ---------- Validaciones de cada campo ----------
+// ---------- Validacions de cada camp ----------
 
 function validaNom() {
   const camp = document.getElementById("nom");
@@ -92,15 +92,15 @@ function validaCorreu() {
   return true;
 }
 
-// ---------- Eventos ----------
+// ---------- Esdeveniments ----------
 
-// Validación progresiva: al salir de cada campo
+// Validació al moment: en sortir de cada camp
 document.getElementById("nom").addEventListener("blur", validaNom);
 document.getElementById("edat").addEventListener("change", validaEdat);
 document.getElementById("cp").addEventListener("blur", validaCodiPostal);
 document.getElementById("correu").addEventListener("blur", validaCorreu);
 
-// Mostrar / ocultar contraseña
+// Mostrar / amagar contrasenya
 function activaMostrarContrasenya(idBoto, idCamp) {
   document.getElementById(idBoto).addEventListener("click", function () {
     const camp = document.getElementById(idCamp);
@@ -116,7 +116,7 @@ function activaMostrarContrasenya(idBoto, idCamp) {
 activaMostrarContrasenya("veure-pass", "pass");
 activaMostrarContrasenya("veure-pass2", "pass2");
 
-// Al enviar: comprueba lo que ya está implementado
+// En enviar: comprova tot el que ja tenim fet
 document.getElementById("formulari").addEventListener("submit", function (event) {
   event.preventDefault();
   const tot = [validaNom(), validaEdat(), validaCodiPostal(), validaCorreu()];
@@ -126,7 +126,7 @@ document.getElementById("formulari").addEventListener("submit", function (event)
   document.getElementById("resum").innerHTML = "<p>Dades correctes.</p>";
 });
 
-// Botón Esborrar: limpia también los mensajes de error
+// Botó Esborrar: neteja també els missatges d'error
 document.getElementById("esborrar").addEventListener("click", function () {
   const ids = ["nom", "edat", "cp", "correu", "pass", "pass2", "privacitat"];
   for (const id of ids) {

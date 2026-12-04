@@ -19,6 +19,7 @@ Descarrega'l al teu ordinador.
 Des de la pàgina web, selecciona'l amb el botó de càrrega.
 No cal posar el CSV al repositori ni publicar-lo a GitHub Pages. Consulta dades/README.md per al detall de la descàrrega.
 
+<<<<<<< HEAD
 Estructura
 UAB-PAI-Accidents/
 ├── README.md
@@ -38,6 +39,11 @@ css/estudiants.css: espai per als estils que desenvolupi l'alumnat.
 js/estudiants.js: funcions i connexions dels exercicis que ha de completar l'alumnat.
 Executar l'aplicació
 No hi ha backend, compilació ni dependències externes. Pots obrir index.html directament amb un navegador modern. Per evitar restriccions locals del navegador també pots servir la carpeta amb un servidor estàtic, per exemple amb l'opció Live Server de VS Code.
+=======
+## Enllaços
+- Repositori GitHub: https://github.com/Aiinasharp/comer--sense-plastic
+- Web a WordPress.com:https://estudio0742.wordpress.com/
+>>>>>>> 54e063cc037faa660894f62bb760e71803cd5830
 
 Obre l'aplicació.
 Selecciona el CSV oficial de 2025.

@@ -4,17 +4,21 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Formulari de registre</title>
+  <!-- Enllacem el full d'estils -->
   <link rel="stylesheet" href="formulari.css">
 </head>
 <body>
   <h1>Formulari de registre</h1>
 
+  <!-- Formulari principal sense validació per defecte del navegador -->
   <form id="formulari" novalidate>
 
+    <!-- Camp del nom i cognoms -->
     <label for="nom">Nom i cognoms</label>
     <input type="text" id="nom">
     <span class="error" id="error-nom"></span>
 
+    <!-- Desplegable per triar el rang d'edat -->
     <label for="edat">Rang d'edat</label>
     <select id="edat">
       <option value="">Selecciona una opció</option>
@@ -27,38 +31,46 @@
     </select>
     <span class="error" id="error-edat"></span>
 
+    <!-- Camp del codi postal (màxim 5 caràcters) -->
     <label for="cp">Codi postal</label>
     <input type="text" id="cp" maxlength="5">
     <span class="error" id="error-cp"></span>
 
+    <!-- Camp del correu electrònic -->
     <label for="correu">Correu electrònic</label>
     <input type="text" id="correu">
     <span class="error" id="error-correu"></span>
 
+    <!-- Camp de la contrasenya amb botó per mostrar/amagar -->
     <label for="pass">Contrasenya</label>
     <input type="password" id="pass">
     <button type="button" id="veure-pass">Mostrar</button>
     <span class="error" id="error-pass"></span>
 
+    <!-- Confirmació de la contrasenya -->
     <label for="pass2">Confirma la contrasenya</label>
     <input type="password" id="pass2">
     <button type="button" id="veure-pass2">Mostrar</button>
     <span class="error" id="error-pass2"></span>
 
+    <!-- Casella per acceptar la privacitat -->
     <label class="check">
       <input type="checkbox" id="privacitat">
       Accepto la política de privacitat
     </label>
     <span class="error" id="error-privacitat"></span>
 
+    <!-- Botons per esborrar o enviar el formulari -->
     <div class="botons">
       <button type="reset" id="esborrar">Esborrar</button>
       <button type="submit">Enviar</button>
     </div>
   </form>
 
+  <!-- Espai on es mostrarà el resum final -->
   <div id="resum"></div>
 
+  <!-- Enllacem l'arxiu JavaScript -->
   <script src="formulari.js"></script>
 </body>
 </html>
