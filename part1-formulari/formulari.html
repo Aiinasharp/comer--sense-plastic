@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulari de registre</title>
+  <link rel="stylesheet" href="formulari.css">
+</head>
+<body>
+  <h1>Formulari de registre</h1>
+
+  <form id="formulari" novalidate>
+
+    <label for="nom">Nom i cognoms</label>
+    <input type="text" id="nom">
+    <span class="error" id="error-nom"></span>
+
+    <label for="edat">Rang d'edat</label>
+    <select id="edat">
+      <option value="">Selecciona una opció</option>
+      <option value="0-17">0–17</option>
+      <option value="18-25">18–25</option>
+      <option value="26-40">26–40</option>
+      <option value="41-55">41–55</option>
+      <option value="56-65">56–65</option>
+      <option value="65+">Més de 65</option>
+    </select>
+    <span class="error" id="error-edat"></span>
+
+    <label for="cp">Codi postal</label>
+    <input type="text" id="cp" maxlength="5">
+    <span class="error" id="error-cp"></span>
+
+    <label for="correu">Correu electrònic</label>
+    <input type="text" id="correu">
+    <span class="error" id="error-correu"></span>
+
+    <label for="pass">Contrasenya</label>
+    <input type="password" id="pass">
+    <button type="button" id="veure-pass">Mostrar</button>
+    <span class="error" id="error-pass"></span>
+
+    <label for="pass2">Confirma la contrasenya</label>
+    <input type="password" id="pass2">
+    <button type="button" id="veure-pass2">Mostrar</button>
+    <span class="error" id="error-pass2"></span>
+
+    <label class="check">
+      <input type="checkbox" id="privacitat">
+      Accepto la política de privacitat
+    </label>
+    <span class="error" id="error-privacitat"></span>
+
+    <div class="botons">
+      <button type="reset" id="esborrar">Esborrar</button>
+      <button type="submit">Enviar</button>
+    </div>
+  </form>
+
+  <div id="resum"></div>
+
+  <script src="formulari.js"></script>
+</body>
+</html>
