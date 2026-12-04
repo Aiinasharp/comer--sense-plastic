@@ -13,7 +13,7 @@ per als veïns.
 
 ## Enllaços
 - Repositori GitHub: https://github.com/Aiinasharp/comer--sense-plastic
-- Web a WordPress.com: <enganxeu aquí l'URL>
+- Web a WordPress.com: https://estudio0742.wordpress.com/
 
 ## Estructura del repositori
 - `part1-formulari/`: Part 1, formulari amb validacions en JavaScript.
