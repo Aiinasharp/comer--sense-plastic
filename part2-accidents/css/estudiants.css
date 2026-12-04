@@ -1,0 +1,46 @@
+/* Caja que contiene cada resultado */
+.resultat {
+  background: #f1f8f1;
+  border-left: 6px solid #2e7d32;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin: 16px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+}
+
+/* Título de cada apartado */
+.resultat h3 {
+  margin: 0 0 8px 0;
+  color: #1b5e20;
+  font-size: 1.1em;
+}
+
+/* Número o dato principal destacado */
+.resultat .xifra {
+  font-size: 2em;
+  font-weight: bold;
+  color: #2e7d32;
+  margin: 4px 0;
+}
+
+/* Texto de apoyo */
+.resultat p {
+  margin: 4px 0;
+  color: #333;
+}
+
+/* Lista de resultados (la usarás en el 2.3) */
+.resultat ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0 0;
+}
+
+.resultat li {
+  padding: 6px 0;
+  border-bottom: 1px solid #c8e6c9;
+}
+
+.resultat li:last-child {
+  border-bottom: none;
+}
